@@ -1,0 +1,5 @@
+week_start_utc,cutoff_utc,partial_week,tickets_opened,tickets_resolved,open_at_cutoff,overdue_at_cutoff,avg_resolution_hours,on_time_resolved,on_time_pct
+2026-11-23,2026-11-30T00:00:00+00:00,False,3,1,3,2,4.0,1,100.0
+2026-11-30,2026-12-07T00:00:00+00:00,False,5,4,4,4,48.5,3,75.0
+2026-12-07,2026-12-14T00:00:00+00:00,False,6,3,7,5,57.33,1,33.33
+2026-12-14,2026-12-15T00:00:00+00:00,True,2,2,7,6,25.0,2,100.0

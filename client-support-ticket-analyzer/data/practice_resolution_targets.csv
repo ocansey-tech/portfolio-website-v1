@@ -1,0 +1,7 @@
+ticket_id,created_at,resolved_at,category,priority
+P01,2026-12-07T08:00:00Z,2026-12-08T07:59:59Z,billing,high
+P02,2026-12-07T08:00:00Z,2026-12-08T08:00:00Z,billing,high
+P03,2026-12-07T08:00:00Z,2026-12-10T07:00:00Z,account,low
+P04,2026-12-01T09:00:00Z,,account,low
+P05,2026-12-12T12:00:00Z,2026-12-14T00:00:00Z,technical,medium
+P06,2026-12-20T20:00:00Z,2026-12-21T00:00:00Z,technical,high

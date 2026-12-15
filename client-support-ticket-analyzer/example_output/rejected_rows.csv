@@ -1,0 +1,7 @@
+line_number,ticket_id,reason
+20,T008,duplicate ticket_id
+21,T019,missing category
+22,T020,"priority must be high, medium, or low"
+23,T021,invalid created_at
+24,T022,resolution cannot precede creation
+25,,missing or invalid ticket_id

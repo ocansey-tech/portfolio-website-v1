@@ -1,0 +1,8 @@
+ticket_id,category,priority,age_hours,threshold_hours,overdue
+T001,account,medium,591.0,48.0,True
+T004,billing,low,396.0,72.0,True
+T008,technical,medium,250.0,48.0,True
+T012,technical,high,112.0,24.0,True
+T017,technical,medium,54.0,48.0,True
+T014,account,high,48.0,24.0,True
+T016,technical,low,11.0,72.0,False
